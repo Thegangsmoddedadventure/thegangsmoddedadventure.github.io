@@ -407,7 +407,7 @@ footer{margin-top:56px;border-top:1px solid var(--line-soft);padding:30px 0 calc
 (function(){
   var box=document.getElementById('live-updates');
   if(!box) return;
-  fetch('https://api.github.com/repos/moelotusdead6-spec/the-gangs-modpack/commits?per_page=4')
+  fetch('https://api.github.com/repos/moelotusdead6-spec/the-gangs-modpack/commits?per_page=2')
     .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
     .then(function(commits){
       commits.forEach(function(c){
